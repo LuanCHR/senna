@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/capa-A.png" alt="SENNA, em amarelo, com as listras verde e azul" width="100%">
+  <img src="docs/capa.png" alt="SENNA, em amarelo, com as listras verde e azul" width="100%">
 </p>
 
 <p align="center">Uma homenagem contada em resultados, 1984 a 1994</p>
@@ -39,9 +39,9 @@ Site estático, sem build e sem framework, que conta a carreira de Ayrton Senna 
 - **Assinatura** desenhada conforme o scroll.
 - **A volta da pole em Mônaco, 1988** (1:23.998): o scroll percorre o traçado, o velocímetro e o cronômetro acompanham, e o nome SENNA entra no final, na mesma seção.
 - **Quatro análises com seletor de ano**, em formato de sanfona:
-  - *Rain Master*: o desempenho dele na chuva (21 corridas, 13 vitórias, 15 pódios).
+  - *Soberania na chuva*: o desempenho dele na chuva (21 corridas, 13 vitórias, 15 pódios).
   - *Senna vs. Prost*: pontos, vitórias e poles lado a lado, só nos anos em que os dois correram.
-  - *The Qualifying King*: 65 poles por temporada e quantas viraram vitória (29, ou 45%).
+  - *A arte da pole*: 65 poles por temporada e quantas viraram vitória (29, ou 45%).
   - *O Rei de Mônaco*: as edições de 1984 a 1993, com as seis vitórias.
 - **Rastro do cursor** em três linhas (amarelo, verde e azul) que seguem o mouse com suavização. Só aparece em dispositivos com mouse e é desligado para quem pede menos movimento no sistema.
 - **Português e inglês**, com botão de troca; a escolha fica salva no navegador.
@@ -53,7 +53,7 @@ Site estático, sem build e sem framework, que conta a carreira de Ayrton Senna 
 | ![Títulos mundiais](docs/screenshots/01-titulos.png) | ![Capacetes](docs/screenshots/02-capacetes.png) |
 | ![Assinatura](docs/screenshots/03-assinatura.png) | ![Volta da pole](docs/screenshots/04-volta-da-pole.png) |
 | ![SENNA no final da volta](docs/screenshots/05-senna-final.png) | ![Senna vs. Prost](docs/screenshots/06-senna-vs-prost.png) |
-| ![The Qualifying King](docs/screenshots/07-qualifying-king.png) | ![O Rei de Mônaco](docs/screenshots/08-rei-de-monaco.png) |
+| ![A arte da pole](docs/screenshots/07-qualifying-king.png) | ![O Rei de Mônaco](docs/screenshots/08-rei-de-monaco.png) |
 
 ## Tecnologias
 
@@ -118,7 +118,7 @@ Os totais batem com os números conhecidos: 162 largadas, 41 vitórias, 65 poles
 
 ## Decisões e limites
 
-- **Rain Master.** O f1db não tem dados de clima. Usei os totais e o critério do site [ayrton-senna.com](https://ayrton-senna.com/records/): 21 corridas molhadas ou parcialmente molhadas, 13 vitórias e 15 pódios. A tabela lista as 18 corridas que consegui identificar uma a uma (as 13 vitórias, mais Adelaide 1989, Barcelona 1992, Ímola 1993, Mônaco 1984 e Canadá 1989). As outras 3 da contagem não têm lista pública. As 13 vitórias foram conferidas contra o f1db.
+- **Soberania na chuva.** O f1db não tem dados de clima. Usei os totais e o critério do site [ayrton-senna.com](https://ayrton-senna.com/records/): 21 corridas molhadas ou parcialmente molhadas, 13 vitórias e 15 pódios. A tabela lista as 18 corridas que consegui identificar uma a uma (as 13 vitórias, mais Adelaide 1989, Barcelona 1992, Ímola 1993, Mônaco 1984 e Canadá 1989). As outras 3 da contagem não têm lista pública. As 13 vitórias foram conferidas contra o f1db.
 - **Velocímetro.** A velocidade é simulada a partir da curvatura do traçado, e o próprio site avisa isso ("vel. simulada"). Não é telemetria real.
 - **Traçado de Mônaco.** É um desenho esquemático, feito a partir do contorno de um mapa do circuito. Serve para contar a volta, não para medir distâncias.
 - **Volta da pole de 1988.** O tempo (1:23.998) e a diferença para o Prost (1:25.425, 1,427 s) são reais. Os cinco trechos de texto acompanham o que ele mesmo contou sobre aquela volta.

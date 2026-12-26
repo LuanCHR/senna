@@ -9,9 +9,9 @@ const T = {
     row1:'três vezes campeão do mundo · quarenta e uma vitórias · sessenta e cinco poles · ',
     row2:'ONDE ELE LARGOU · ONDE ELE CHEGOU · ONDE ELE LARGOU · ONDE ELE CHEGOU · ',
     c_h:'Quatro perguntas.', c_p:'Cada uma vira uma tela com dados reais, com seletor de ano.',
-    c1d:'Senna na chuva: posição, resultado e adversários em corridas molhadas.',
+    c1t:'Soberania na chuva', c1d:'Senna na chuva: posição, resultado e adversários em corridas molhadas.',
     c2d:'Classificação, vitórias, poles, pódios, abandonos e confrontos diretos.',
-    c3d:'As 65 poles e quantas viraram vitória.', c4t:'O Rei de Mônaco', c4d:'Seis vitórias, cinco consecutivas entre 1989 e 1993.',
+    c3t:'A arte da pole', c3d:'As 65 poles e quantas viraram vitória.', c4t:'O Rei de Mônaco', c4d:'Seis vitórias, cinco consecutivas entre 1989 e 1993.',
     soon:'dados na próxima etapa', m_s:'Mônaco', m_h:'Rei<br>do principado',
     foot:'Projeto independente, feito como homenagem e sem fins comerciais. Fotos e marcas pertencem aos seus titulares; nenhuma ligação com a família Senna, o Instituto Ayrton Senna ou a Fórmula 1.'
   },
@@ -24,9 +24,9 @@ const T = {
     row1:'three-time world champion · forty-one wins · sixty-five poles · ',
     row2:'WHERE HE STARTED · WHERE HE FINISHED · WHERE HE STARTED · WHERE HE FINISHED · ',
     c_h:'Four questions.', c_p:'Each one becomes a screen with real data and a year selector.',
-    c1d:'Senna in the rain: position, result and rivals in wet races.',
+    c1t:'Supremacy in the rain', c1d:'Senna in the rain: position, result and rivals in wet races.',
     c2d:'Standings, wins, poles, podiums, retirements and head-to-head results.',
-    c3d:'The 65 poles and how many became wins.', c4t:'The King of Monaco', c4d:'Six wins, five in a row between 1989 and 1993.',
+    c3t:'The art of the pole', c3d:'The 65 poles and how many became wins.', c4t:'The King of Monaco', c4d:'Six wins, five in a row between 1989 and 1993.',
     soon:'data in the next stage', m_s:'Monaco', m_h:'King<br>of the principality',
     foot:'Independent project, made as a tribute and not for profit. Photos and trademarks belong to their owners; no affiliation with the Senna family, the Instituto Ayrton Senna or Formula 1.'
   }
@@ -280,8 +280,8 @@ setLang(startLang);
     },
     quali() {
       const x = t(), mx = Math.max(...YEARS.map(y => D.senna[y].poles)), NOLBL = [1987, 1992, 1993, 1994];
-      const cols = YEARS.map(y => { const s = D.senna[y], ph = s.poles / mx * 100, gh = s.poleWins / mx * 100;
-        const inside = gh / 100 * 11 >= 1.15, lbl = s.poleWins > 0 && !NOLBL.includes(y) ? `<u class="${inside ? 'in' : ''}" style="bottom:${gh}%">${s.poleWins}</u>` : '';
+      const cols = YEARS.map(y => { const s = D.senna[y], ph = s.poles / mx * 100, gh0 = s.poleWins / mx * 100, show = s.poleWins > 0 && !NOLBL.includes(y), gh = show ? Math.max(gh0, 11.5) : gh0;
+        const inside = true, lbl = show ? `<u class="${inside ? 'in' : ''}" style="bottom:${gh}%">${s.poleWins}</u>` : '';
         return `<div class="qc ${sel === y ? 'on' : ''}" title="${y}: ${s.poles} ${x.poles}, ${s.poleWins} ${x.q_leg2}"><div class="qb"><i class="a" style="height:${ph}%"></i><i class="b" style="height:${gh}%"></i>${lbl}</div><em>${s.poles}</em><span>${y}</span></div>`; }).join('');
       const P = yrs(sel).reduce((a, y) => a + D.senna[y].poles, 0), W = yrs(sel).reduce((a, y) => a + D.senna[y].poleWins, 0);
       const list = D.poles.filter(p => sel === 'all' || p.year === sel);
