@@ -2,6 +2,8 @@
   <img src="docs/capa-A.png" alt="SENNA, em amarelo, com as listras verde e azul" width="100%">
 </p>
 
+<p align="center">Uma homenagem contada em resultados, 1984 a 1994</p>
+
 # Senna: uma homenagem em dados
 
 Site de portfólio, estático e sem dependências de build, que conta a carreira de Ayrton Senna (1984 a 1994) pelos resultados das corridas. A parte visual é de homenagem: tipografia grande, scroll que conta uma volta e um rastro de cursor nas cores do capacete. A parte de dados é Python: um script baixa as corridas, confere os totais e gera o arquivo que o site lê.
